@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sammy's Inheritance - A Text Adventure</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Inventory Sidebar -->
+    <div id="inventory-panel" class="inventory-panel">
+        <div class="inventory-header">
+            <h2>Inventory</h2>
+            <button id="close-inventory" class="inventory-close">&times;</button>
+        </div>
+        <div id="inventory-list" class="inventory-list">
+            <p class="inventory-empty">Your pockets are empty.</p>
+        </div>
+    </div>
+    <div id="inventory-overlay" class="inventory-overlay"></div>
+
+    <!-- Item Detail Modal -->
+    <div id="item-modal" class="item-modal">
+        <div class="item-modal-content">
+            <h3 id="item-modal-name"></h3>
+            <p id="item-modal-desc"></p>
+            <button id="item-modal-close" class="btn btn-secondary">Close</button>
+        </div>
+    </div>
+
+    <!-- Main Game Container -->
+    <div id="game-container" class="game-container">
+        <div id="game-header" class="game-header">
+            <h1 id="location-title"></h1>
+            <button id="inventory-btn" class="inventory-btn" style="display:none;" title="Inventory">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                <span id="inventory-count" class="inventory-count" style="display:none;">0</span>
+            </button>
+        </div>
+
+        <div id="game-text" class="game-text"></div>
+
+        <div id="game-choices" class="game-choices"></div>
+    </div>
+
+    <!-- Credits -->
+    <div class="credits">
+        Original game by <strong>Paige Burns</strong> &bull; Web adaptation
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
